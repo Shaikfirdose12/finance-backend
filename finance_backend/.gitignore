@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables — never commit real secrets
+.env
+!.env.example
+
+# SQLite database created at runtime
+*.db
+*.sqlite3
+
+# Python cache files
+_pycache_/
+*.pyc
+*.pyo
+
+# Logs
+*.log
